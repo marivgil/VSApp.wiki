@@ -9,3 +9,7 @@ Autenticar login de la aplicación mediante Auth0
 
 ## Diagrama de arquitectura
 
+## Modelo de Datos
+
+https://drive.google.com/open?id=1RQ-1JZTRm5qz7TQp4barsCsiI_EkdTiL
+
