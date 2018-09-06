@@ -9,11 +9,11 @@ Autenticar login de la aplicación mediante Auth0
 
 ## Diagrama de Clases
 
-https://drive.google.com/open?id=1YCeY4sAIPV8MlSwX_GgMM0A6XhejDEHa
+![Diagrama de Class](https://github.com/marivgil/VSApp/blob/master/Diagramas/Diagrama%20de%20Clases.png)
+
 
 ## Diagrama de arquitectura
 
 ## Modelo de Datos
 
-https://drive.google.com/open?id=1RQ-1JZTRm5qz7TQp4barsCsiI_EkdTiL
-
+![Modelo de Datos](https://github.com/marivgil/VSApp/blob/master/Diagramas/Modelo%20de%20Datos.png)
