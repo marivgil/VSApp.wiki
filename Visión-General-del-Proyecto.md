@@ -17,7 +17,7 @@ Los posibles donadores se contactan con la fundación. Se les pasa el contacto d
 ### Gestión de pedido - Calle
 Todos los viernes por la noche 17 equipos de 5 a 7 personas salen a realizar recorridas por las calles de CaBa repartiendo alimento. Además de un plato de comida caliente, entregan donaciones de ropa. Hace dos semanas se implementó un sistema de planillas impresas (antes dependía de la memoria del voluntario del recorrido) donde se va anotando los pedidos de ropa (tipo, sexo, tamaño, talle) que hacen las personas en situación de calle que visitan. Cada planilla es entregada al final del recorrido al  responsable del mismo y luego el equipo encargado de sede se ocupa durante la semana de armar el pedido para poder ser entregado el próximo viernes de recorrido.
 
-### Gestión de Insumos - Hospitales
+### Gestión de Insumos y Existencias- Hospitales
 La fundación da asistencia a cuatro hospitales, se les reparten donaciones y luego equipos de voluntarios disfrazados se quedan un par de horas jugando con los niños internados. Las donaciones las clasifican en dos tipos, Insumos y Existencias. Insumos son elementos que comprar los DFM, como ser pañales o juguetes que deben ser nuevos para los pacientes oncológicos y las Existencias son pedidos que hacen los hospitales como ser donaciones de sillas de ruedas, tensiometros, televisores para los pacientes, mesas para los televisores, etc.
 Actualmente los insumos se reparten “a ojo” entre los cuatro hospitales. Necesitan relevar, llevar un stock y controlar cantidades y necesidades de insumos y existencias.
 
