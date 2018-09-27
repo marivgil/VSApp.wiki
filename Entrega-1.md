@@ -5,14 +5,10 @@
 
 ## Diagrama de Casos de Uso
 
+![Diagrama de Casos de Uso]()
 
 
 ## Diagrama de Clases
-
-
-
-## Diagrama de arquitectura
-
 
 
 ## Modelo de Datos
