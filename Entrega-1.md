@@ -1,6 +1,13 @@
 
 ## Caso de uso a desarrollar
 
+* Como user quiero consultar el listado  de los pedidos que realizaron todos los equipos de calle el ultimo viernes
+
+* Como user quiero cargar un listado semanal de pedidos por equipo de calle.
+
+* Como user quiero cargar los insumos que ingresan (Stock)
+
+* Como user quiero consultar un informe de insumos, existencias y que se encuentra asignado a cada hospital
 
 
 ## Diagrama de Casos de Uso
