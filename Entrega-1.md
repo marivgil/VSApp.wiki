@@ -17,7 +17,7 @@
 
 ## Diagrama de Clases - BackEnd
 
-https://github.com/marivgil/VSApp/blob/master/Diagramas/Diagrama%20de%20Clases%20Backend%20-%20Entrega%201.png
+![Diagrama de Clases Backend](https://github.com/marivgil/VSApp/blob/master/Diagramas/Diagrama%20de%20Clases%20Backend%20-%20Entrega%201.png)
 
 ## Diagrama de Clases - FrontEnd
 
