@@ -15,8 +15,11 @@
 ![Diagrama de Casos de Uso](https://github.com/marivgil/VSApp/blob/master/Diagramas/Casos%20de%20uso%20VS%20-%20Entrega%201.png)
 
 
-## Diagrama de Clases
+## Diagrama de Clases - BackEnd
 
+https://github.com/marivgil/VSApp/blob/master/Diagramas/Diagrama%20de%20Clases%20Backend%20-%20Entrega%201.png
+
+## Diagrama de Clases - FrontEnd
 
 ## Modelo de Datos
 ![Modelo de Datos](https://github.com/marivgil/VSApp/blob/master/Diagramas/Modelo%20de%20Datos%20-%20Entrega%201.png)
