@@ -7,7 +7,7 @@ Se agregaron validación en campos en los que permitía ingresarse valores en nu
 
 Se trato de llevar la aplicación a una paleta de colores visualmente homogénea y acorde a los tonos del logo de la fundación.
 
-Se plantea un modelo más  robusto y sostenible en el tiempo, tratando de eliminar la necesidad en un futuro de querer que modificar código en el caso de querer realizar algún alta de actores como hospitales, recorridos, etc.
+Se plantea un modelo más  robusto y sostenible en el tiempo, tratando de eliminar la necesidad en un futuro de tener que modificar código en el caso de querer realizar algún alta de actores como hospitales, recorridos, etc.
 
 ## Diagrama de Arquitectura
 ![Diagrama de arquitectura](https://github.com/marivgil/VSApp/blob/master/Diagramas/Diagrama%20de%20Arquitectura%20-%20Entrega%202.png)
