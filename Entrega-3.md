@@ -12,4 +12,4 @@ En cuanto al frontEnd, en el transcurso del desarrollo me di cuenta que son dema
 Se propone cambiar al diseño utilizando varios carruseles además  de agregar como feedback lo que se va cargando (lo cual se encontraba en la primer versión de la pantalla pero no en la perteneciente a esta entrega).
 
 ## Modelo de Datos
-![Modelo de Datos]()
+![Modelo de Datos](https://github.com/marivgil/VSApp/blob/master/Diagramas/Modelo%20de%20Datos%20-%20Entrega%203.png)
