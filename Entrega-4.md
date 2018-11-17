@@ -7,8 +7,16 @@ La planilla que utilizan actualmente es la siguiente:
 
 La funcionalidad sufrió muchas modificaciones a lo largo del último mes, siendo estas versiones algunas de ellas:
 
-![otraVersion]()
-![otraVersion]()
+![otraVersion](https://github.com/marivgil/VSApp/blob/master/Versiones%20varias/pedido_calle_v1.png)
+
+
+![otraVersion](https://github.com/marivgil/VSApp/blob/master/Versiones%20varias/pedido_calle_v2.png)
+
+
+![otraVersion](https://github.com/marivgil/VSApp/blob/master/Versiones%20varias/pedido_calle_v3.png)
+
+
+![otraVersion](https://github.com/marivgil/VSApp/blob/master/Versiones%20varias/pedido_calle_v4.jpeg)
 
 Finalmente se tomaron las siguientes decisiones:
 
@@ -19,6 +27,10 @@ Finalmente se tomaron las siguientes decisiones:
 - Se agrega la opción de "Otros" para poder cargar algún otro insumo que no se encuentre pre cargado en las opciones de prendas.
 
 - Al finalizar se presenta un informe completo de todo lo cargado para que finalmente sea cerrado el pedido y persistidos los datos.
+
+- Se utilizan tipos de fuentes grandes ya que la actividad es de noche y caminando por la calle
+
+- Se intentó hacer que la interfaz sea lo más amena posible ya que el grupo de usuarios que van a utilizar esta funcionalidad podría o no estar familiarizado con el manejo de este tipo de herramientas informáticas.
 
 ## Diagrama de casos de uso
 ![Diagrama de casos de uso](https://github.com/marivgil/VSApp/blob/master/Diagramas/Casos%20de%20uso%20VS%20-%20Entrega%204.png)
